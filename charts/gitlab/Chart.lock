@@ -1,9 +1,9 @@
 dependencies:
 - name: gitlab
   repository: https://charts.gitlab.io
-  version: 10.6.0
+  version: 10.6.1
 - name: valkey
   repository: https://valkey.io/valkey-helm/
   version: 1.0.0
-digest: sha256:db835516d220c46e40871783461428a25c3470ea0f0b0b8ac460c15a408d61d2
-generated: "2026-11-19T15:20:18.81809134Z"
+digest: sha256:ce0bcef11889b97aa8863fc1317ed8d3386f417cebc6204978284140d555688e
+generated: "2026-11-20T07:20:29.330610962Z"
