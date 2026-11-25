@@ -28,5 +28,5 @@ dependencies:
   version: ">=0.29.0"
   repository: https://helm.releases.hashicorp.com
 - name: vault-secrets-operator
-  version: ">=0.9.0"
+  version: "=1.6.2"
   repository: https://helm.releases.hashicorp.com
