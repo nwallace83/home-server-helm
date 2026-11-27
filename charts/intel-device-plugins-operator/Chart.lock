@@ -1,6 +1,6 @@
 dependencies:
 - name: intel-device-plugins-operator
   repository: https://intel.github.io/helm-charts
-  version: 0.37.1
-digest: sha256:45800911fa7b0a2236290eaf3a1764102d101fca07f4b7383344ea5b6a4739e1
-generated: "2026-10-06T10:20:23.709027106Z"
+  version: 0.37.2
+digest: sha256:677d1c6e4a2b85dd139128c62268958f29553a07c9acbabc2b3c0241f985fc2a
+generated: "2026-11-27T15:20:21.646212419Z"
