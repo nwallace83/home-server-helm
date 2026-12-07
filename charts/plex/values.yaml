@@ -5,12 +5,12 @@ localGID: "1000"
 loadBalancerIP: 192.168.2.15
 commonLabels:
   backstage.io/kubernetes-id: plex
-resources:
-  limits:
-    gpu.intel.com/i915: "1"
-  requests:
-    cpu: 1
-    gpu.intel.com/i915: "1"
+# resources:
+#   limits:
+#     gpu.intel.com/i915: "1"
+#   requests:
+#     cpu: 1
+#     gpu.intel.com/i915: "1"
 httpRoute:
   parentRefs:
   - group: gateway.networking.k8s.io
