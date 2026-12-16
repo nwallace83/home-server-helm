@@ -9,7 +9,7 @@ spec:
     matchLabels:
       app: {{ .Release.Name }}
   serviceName: {{ .Release.Name }}
-  replicas: 0
+  replicas: 1
   minReadySeconds: 10
   template:
     metadata:
