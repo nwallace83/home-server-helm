@@ -1,6 +1,6 @@
 dependencies:
 - name: ollama
   repository: https://helm.otwld.com/
-  version: 1.96.0
-digest: sha256:4b9fe9249afcbb7304135bdf0848ee3b2e01d44d27f51aa40125b9702023b259
-generated: "2026-11-24T11:20:37.649294962Z"
+  version: 1.97.0
+digest: sha256:0d9d276c40bd4d90e7c399b988d2f73de29d58a44abbec6611eae58f562a07cd
+generated: "2026-12-16T17:13:51.173967127Z"
