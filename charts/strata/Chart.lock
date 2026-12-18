@@ -4,6 +4,6 @@ dependencies:
   version: 0.1.11
 - name: open-webui
   repository: https://helm.openwebui.com
-  version: 19.1.0
-digest: sha256:547142496127aae0c1d960dc4b3648f56327e4b9e6b5fadc73a13b66631e29cf
-generated: "2026-12-18T07:20:29.419643508Z"
+  version: 19.3.0
+digest: sha256:f080ec4114fe8b26dd3e7546947e325f4f30b5600e0ca78ff626b0d505dbeac0
+generated: "2026-12-18T23:20:27.922389412Z"
