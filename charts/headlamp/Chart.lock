@@ -1,6 +1,6 @@
 dependencies:
 - name: headlamp
   repository: https://kubernetes-sigs.github.io/headlamp
-  version: 0.46.0
-digest: sha256:a832dad6d5aebeae386a80ae1936d839081cd0d40066e266b86fffab64efe3a0
-generated: "2026-10-16T02:20:35.450960328Z"
+  version: 0.47.0
+digest: sha256:705247124b24a88af3d12671639a52907a7374f35694fdc307fb76802005d56b
+generated: "2026-12-22T03:20:31.083467741Z"
